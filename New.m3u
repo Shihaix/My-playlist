@@ -186,12 +186,13 @@ https://cdnssc.wewatch.asia/b3A9WTJsa1BUazNNVFJHUXpsRE1qWTBNRFEzTkRBNU9URkRORUl3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 5.1; AFTS Build/LMY47O) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/41.99900.2250.0242 Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5600/default_primary.mpd
 
+
 #EXTINF:-1 tvg-id="611.astro" tvg-name="Astro Ceria HD" group-title="Kids" tvg-logo="https://i.ibb.co/Qk5JhQ4/ceria2024.png",Astro Ceria 
 #KODIPROP:inputstream.adaptive.manifest_type=dash 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b6e60ca0d28e8f97395f07b4e2e53a10:0f0ea6c3543c29d7f513eb886eb74f88
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 5.1; AFTS Build/LMY47O) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/41.99900.2250.0242 Safari/537.36
-#https://9081714d128345c3a58b0ee3357ab169.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/ceb8322ae2e84c32cb0fce196fdc60100025ab50/MT-CH64-dash/vsg/41i_HO_fnC20TcbiIHhEr6sGGKsNFZA4NPZz7-pSkLDBg=EXuG/dash-wv/jitp-dashisowm/2606/default_primary.mpd
+https://9081714d128345c3a58b0ee3357ab169.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/ceb8322ae2e84c32cb0fce196fdc60100025ab50/MT-CH64-dash/vsg/41i_HO_fnC20TcbiIHhEr6sGGKsNFZA4NPZz7-pSkLDBg=EXuG/dash-wv/jitp-dashisowm/2606/default_primary.mpd
 
 
 #EXTINF:-1 tvg-id="550" tvg-name="Dreamworks" tvg-logo="https://i.ibb.co/FXj2s8g/dreamworks.png" group-title="Kids",Dreamworks
